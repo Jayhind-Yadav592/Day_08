@@ -1,14 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    sty
+    <title>combined</title>
+    <style>
+        .box {
+            border: 2px solid blue;
+            margin: 34px;
+            padding: 45px;
+            display: inline-block;
+            display: grid;
+            justify-content: center;
+            color: red;
+            background-color: yellow;
+        }
+
+        .box2 {
+            border: 2px solid blue;
+            background-color: yellow;
+            color: rgb(169, 50, 6);
+            margin: 34px;
+            padding: 45px;
+            box-shadow: 5px 7px 11px 1px #058e07;
+            display: grid;
+            justify-content: center;
+
+        }
+
+        #box {
+            color: red;
+            display: grid;
+            justify-content: center;
+            border: 2px solid blue;
+            background-color: aqua;
+        }
+
+        div ul li {
+            background-color: yellow;
+            list-style-position: inside;
+            list-style-type: square;
+            border: 2px solid blue;
+            color: red;
+            margin: 3px;
+            padding: 10px;
+
+            /*list-style:disc inside ;*/
+            /*list-style-image:url();*/
+
+        }
+    </style>
 </head>
+
 <body>
+    <h1 id="box">This is combined the Display , Shadows and List</h1>
     <div class="box">
-This is Display property
+        <h2>This is Display property</h2>
+    </div>
+    <div class="box2">
+        <h2>This is a Shadows property</h2>
+    </div>
+    <div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>about</li>
+                <li>Address</li>
+            </ul>
+        </nav>
     </div>
 </body>
+
 </html>
